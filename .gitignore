@@ -1,0 +1,6 @@
+.env*
+!.environment
+
+node_modules/
+vendor/*
+!vendor/lib-test
